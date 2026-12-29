@@ -34,6 +34,7 @@ public class INrc {
             Total = principal * Math.pow(1 + interest, time) - principal;
             //Compound interest - P * (1 + r)^2
         }
+        
 
         System.out.println("Interest accrued £ " + Total);
         System.out.println("Total £ " + (Total + principal));
