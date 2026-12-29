@@ -5,11 +5,54 @@ Simple interest - Interest = principal * interest rate * Time (in years)
 Essentially as though you withdrew the interest earnings everytime you were paid rather than putting back into the principal (original amount you started with)
 
 
-Compound interest - P * (1 + r)^2
+Compound interest:
+Final balance = P * (1 + r)^t
+Interest accrued = P * (1 + r)^t - P
                     P Principal
                     r annual interest rate
                     t time (in years)
 Accrued funds from interest is added to the original amount and interest applies to that new greater principal.
 You are earning interest on interest.
+
+
+
+
+
+
+---------------------------------------------------------------------------------------------------------
+---------------------------------------------------------------------------------------------------------
+
+
+
+
+
+
+tested output of INrc.java @ Tue, 29/12, 12:50
+output:
+@Ophanim7 ➜ /workspaces/SSD-Interest-Rate-Calculator/notes (master) $ java INrc.java
+Enter starting amount of money
+1000 
+Enter interest rate
+10
+Enter time in years
+5
+Enter interest type - simple or compound
+simple
+Interest accrued £ 500.0
+Total £ 1500.0
+
+tested ouput of INrc.java @ Tue, 29/12, 12:52
+output:
+Enter starting amount of money
+1000
+Enter interest rate
+10
+Enter time in years
+5
+Enter interest type - simple or compound
+compound
+Interest accrued £ 610.5100000000004
+Total £ 1610.5100000000004
+
 
 
