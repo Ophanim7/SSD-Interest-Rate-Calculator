@@ -31,7 +31,7 @@ public class INrc {
             //Simple interest - Interest = principal * interest rate * Time (in years)
         }
         else if (Objects.equals(intrType, "compound")){
-            Total = (principal * (Math.pow((1 + interest) , 2)) );
+            Total = principal * Math.pow(1 + interest, time) - principal;
             //Compound interest - P * (1 + r)^2
         }
 
